@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-900 text-white;
+  }
+}
+
+/* Glass effect */
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+/* Glow effect for hero title */
+.glow {
+  text-shadow: 0 0 15px rgba(0, 173, 181, 0.8);
+}
+
+/* Animated background */
+.bg-animated {
+  background: radial-gradient(circle at top left, #00adb5 0%, transparent 60%),
+              radial-gradient(circle at bottom right, #ff00aa 0%, transparent 60%),
+              #0f172a; /* fallback dark bg */
+}
